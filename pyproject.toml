@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hidden-prompt-scanner"
+version = "0.1.0"
+description = "Find invisible characters and hidden instructions in the files your AI coding agent reads, like AGENTS.md and .cursorrules."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Umar Mushtaq" }]
+requires-python = ">=3.10"
+keywords = ["ai-security", "prompt-injection", "unicode", "cursor", "copilot", "claude-code"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamumarmushtaq/hidden-prompt-scanner"
+
+[project.scripts]
+hidden-prompt-scanner = "hidden_prompt_scanner:main"
+
+[tool.setuptools]
+py-modules = ["hidden_prompt_scanner"]
